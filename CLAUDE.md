@@ -458,14 +458,18 @@ client-trusted (known limitation).
   `docs/cent-jeux.md` of the Unity repo (edit `Tools/cent/cent.py`, not the file). Waves 1 and 2 are published (0.1.127, 0.1.128).
   Method: one worker per game in its own worktree (`jeu-<x>`), then the same worker checks on screen in voie-4
   (`voie.sh preparer vue-<x>` then cherry-pick), then one integration worker gathers the `vue-*` branches; `OrderixUnity-wt\voie-4` is the lane reserved for checking
-  these games on screen. Companion pet prototype (3D cute recommended over voxel; gaussian splat ruled out):
+  these games on screen (removed 2026-12-04 with `meta`, the Library source for new lanes: recreate it from the main repo's
+  Library if games resume). Companion pet prototype (3D cute recommended over voxel; gaussian splat ruled out):
   https://claude.ai/artifact/LBBdFK3eu9dnJ65jXkfUx6 — the owner has not decided anything about it.
 - Tester notes ("Corriger maintenant") run in parallel lanes since 2026-11-26 (owner: "each note as soon as it
   arrives"): three permanent copies `OrderixUnity-wt\voie-1|2|3` (third added 2026-11-27), each with its own headless editor and product name; the
   watcher gives each request to a free lane, one session per lane that codes, checks on screen and tests there, then
   publishes through two queues (`Tools/retours/guichet.py`: « notes » for retours.json and the journal, « publication »
   for merging into main, the main editor and publier.sh). Anyone else touching docs/journal.md, retours.json or the
-  main editor takes the matching queue too. Without lanes the watcher falls back to batches (`travail.CONSIGNE`). See
+  main editor takes the matching queue too. Without lanes the watcher falls back to batches (`travail.CONSIGNE`).
+  **2026-12-17: the three lanes were removed (owner's go, disk space; unused since 2026-11-28), so the watcher now works in
+  batches in the main repo.** To bring parallel lanes back: `git worktree add ..\OrderixUnity-wt\voie-N`, copy the main
+  repo's Library into it (about 3 GB each), then `voie.sh preparer`. See
   `Tools/retours/installer.md` in the Unity repo. Tests: `AgentScripts/tests.sh` (45 s; sixteen long generator tests
   are `[Explicit]` and run only when their game changed, or with `--tout`).
 - Several sessions edit the Unity repo at once (tester notes): do big work in a git worktree with its own editor
