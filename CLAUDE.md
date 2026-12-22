@@ -112,7 +112,7 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.155 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.156 (2026-12-22). Nothing verified on a phone.
 - 0.1.155 (owner's ask), awaiting his verdict: 3D companion, a coin sink (third pane of Collection, open at 12 wins; `Core/Meta/Companion.cs`,
   `Wardrobe.cs`, `App/Companion/`, `App/Meta/CompanionScreen.cs`, `WardrobeScreen.cs`): paid care (about 140 coins a day), no punishment when
   neglected, clothes at fixed coin prices only (never a draw), monthly costume in the season. Meshes come from `Documents\Orderix_Persos` through
