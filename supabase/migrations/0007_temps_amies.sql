@@ -80,3 +80,6 @@ $$;
 revoke execute on function public._avis_amies()          from public, anon, authenticated;
 revoke execute on function public.amies_a_prevenir(text) from public;
 grant  execute on function public.amies_a_prevenir(text) to anon, authenticated;
+
+-- L'API relit la liste des fonctions, sinon elle répond « fonction absente ».
+notify pgrst, 'reload schema';
