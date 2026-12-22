@@ -112,7 +112,14 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.156 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.157 (2026-12-22). Nothing verified on a phone.
+- 0.1.157 (owner's decision, 2026-12-22): the meta is REDUCED to places, companion, season (with Passe Or), friends and daily board. League,
+  tournament, race, album, wheel, quests, daily gift, star chest, tour, star week, achievements, decors, shop and Gems are hidden, not deleted:
+  `Core/Meta/MetaFocus.cs` (`Wanted` false gives everything back; remove a system from `Hidden` to reopen it alone). The older lines below
+  describe the full meta. Rules tests run on the full meta; call `MetaFocus.Apply()` in a test to judge the reduced one.
+- Surprise chests (owner's ask, « avec des raretées façon brawlstars »): `Core/Meta/SurpriseChest.cs`, at the 1st and 5th win of the day, five
+  rarities with odds shown in game, Légendaire gives a companion garment, NEVER sold. Awaiting his verdict: cadence, odds, contents, coin rates
+  (`docs/economie-design.md` section 9 in the Unity repo). `Core/LegalText.cs` still mentions the hidden systems.
 - 0.1.155 (owner's ask), awaiting his verdict: 3D companion, a coin sink (third pane of Collection, open at 12 wins; `Core/Meta/Companion.cs`,
   `Wardrobe.cs`, `App/Companion/`, `App/Meta/CompanionScreen.cs`, `WardrobeScreen.cs`): paid care (about 140 coins a day), no punishment when
   neglected, clothes at fixed coin prices only (never a draw), monthly costume in the season. Meshes come from `Documents\Orderix_Persos` through
