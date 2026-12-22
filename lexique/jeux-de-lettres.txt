@@ -1,0 +1,404 @@
+# Listes de mots de La Gaufre, La Grille aux Mots et Le Mot le Plus Long (Orderix).
+# Tirees du lexique francais de Grammalecte 7.7, licence MPL 2.0 (http://www.mozilla.org/MPL/2.0/) : voir LICENCE.md.
+
+## MotPlusLongLexique
+
+            // 4 lettres
+            abri abus acte agir aide aigu aile aîné+ aire+ aise amer+ ange anis anse+ août arme aube+ auge+ aval aveu avis azur+ bain+ banc+ base beau
+            bébé+ bête bien bise+ bleu bloc blog bobo+ bois bond+ bord boue bout bras bref+ brin+ brio brun+ brut café cage+ camp cape+ case+ cave+
+            cent cerf+ char chat+ chef cher chic choc chou ciel cime+ ciné+ cire+ cité clan+ clef+ clic+ clip+ clos clou+ club code coin cône+ côté
+            coup cour crin+ croc+ crue+ cube+ cuir+ curé cuve+ daim+ dame date déco défi+ déjà demi démo+ dent+ dico+ dieu dire diva+ dodo+ doré dose+
+            doux drap+ duel+ dune+ écho+ éden édit+ égal élan+ elfe+ émoi épée état être étui+ euro+ exil exit face fade faim+ fait faux fête fier+
+            file+ film+ fils fixe flan+ flot+ flou flux foie foin fois fond foot fort four+ fret fuir fumé gage+ gain+ gala+ gant gare gens gîte+ golf
+            goût gras gril+ gris grog gros grue+ haie hier ibis idée îlot+ info+ iris ivre jade jazz jean+ jeté joie joli joue+ jour judo juge juin
+            jupe+ juré+ kaki kilo+ kiwi+ lait lama+ lame+ lent leur lien lier lieu lime lion lire lobe+ loge+ logo loin long lors loto+ loup+ luge+
+            lune luxe+ lynx lyre+ mage+ mail+ main maïs mâle+ mare+ mari mars même mémo+ menu+ mère midi miel mime+ mine mini+ mire+ mise mite+ mode
+            mois mont moto+ moue+ muet mule+ mûre+ muse+ nage+ naïf neuf névé+ noce+ noël noir noix none nord note nuit ocre+ œil œuf+ ogre+ onde+
+            oral orbe+ orge oser ôter ours page pain pair+ paix pâle paon+ papa+ papi parc pari+ part pâte pavé+ pays peau père peur pied pile+ pipe+
+            pire+ plan plat plus pneu+ poil+ pois pôle+ polo+ pont porc+ port pose prêt prix prof+ puis pull+ quai+ race rage+ rail+ rame+ rang râpe+
+            rare raté rave+ rein+ rêve rhum ride+ rien rime+ rire rite+ rive robe rôle rond+ rose rôti+ roue+ rude ruse+ saga+ sage sain sale+ sang
+            sans sauf saut+ scie+ seau sens sept seul silo sire+ site snob+ soda+ sofa+ soie soif soin soir sole+ solo+ sort soul suer tact talc tant
+            tape+ tard taux taxe+ taxi+ télé+ test+ tête têtu thon+ tige+ toge+ toit tome tort tour tout tram très trio+ trop trot trou truc+ tube+
+            tune type unir user vain vase+ veau vélo+ vent vers vert vide visa+ vite vœu voie voir voix vote vrai zéro+ zinc+ zone
+
+            // 5 lettres
+            abîme+ abord abris accès achat+ acide+ acier+ actes actif+ adage+ adieu agent+ agile agora+ aider aides aigle+ aigre ailes aimer ainsi
+            aises ajout+ album+ algue+ alibi+ allée+ aller alors alpha alpin amant+ ambre+ amour ample ancre+ anges angle+ année+ apéro+ appel+ appui+
+            après arbre+ arche+ arène+ armée+ armer armes arôme+ arrêt+ asile+ assez atlas atome+ atout+ audio+ audit+ aussi autre+ avant avide avion+
+            avoir avril+ bacon+ bague+ balai+ balle+ bande+ barbe+ baron+ barre+ baser bases bâtir bâton+ bazar+ bêche+ beige+ béret+ berge+ bêtes
+            béton+ biais bible+ biche+ biens bière+ bijou bilan+ bille+ blanc+ bleus blocs blond+ blues bœuf+ boire boîte+ bonus bords borne+ botte
+            bouée+ bouge boule+ bouts bovin+ boxer+ brave+ bravo+ brise+ bruit+ brume+ bulbe+ bulle+ buste+ câble+ cacao cache+ cadet+ cadre+ cafés
+            calme+ camps canal canne+ canoë+ canon+ carat+ cargo+ carré+ carte+ casse+ cause+ chair+ champ+ chant+ chaos chars chaud+ chefs chêne+
+            chien+ chocs choix chose+ chute+ cible+ citer cités civil+ clair+ clone+ clown+ clubs coach+ cobra+ cocon+ codes cœur+ coins colis colle+
+            comme congé+ conte+ copie+ corde+ corne+ corps côtés coton+ coude+ coupe+ coups cours court crabe+ craie+ crâne+ créer crème+ crêpe+ creux
+            crier crise+ croix cuire culte+ cumin+ curés cycle+ cygne+ dames danse+ dater dates datte+ débat+ début+ décor+ dégât+ degré+ délai+
+            délit+ delta+ dense dépôt+ désir+ dette+ digne digue+ dîner+ disco divan+ divin+ dogme+ doigt+ doute+ drame+ drive+ droit+ durée+ durer
+            duvet+ écart+ échec+ éclat+ école+ écran+ écume+ effet+ égout+ élève+ élire élite+ émail encre+ enfer+ enfin enjeu ennui+ envie+ envoi+
+            envol+ épais épées épice+ épine+ époux épure essai+ essor+ étage+ étang+ étape+ états étole+ étude+ évier+ exact excès exilé+ exils extra+
+            fable+ faces faire faits farce+ faune+ faute+ fauve+ femme+ fente+ ferme+ fêter fêtes fibre+ fiche+ ficus figue+ filer filet+ fille+
+            filon+ final+ finir fixer flair+ flanc+ fleur+ flirt+ flûte+ foire+ folie+ fonds force+ forêt+ forge+ forme+ forte forum+ fouet+ foule+
+            frais franc+ frein+ frère+ frigo+ frire frite froid front+ fruit+ fugue+ fuite+ fumer furie+ fusil+ futur+ galet+ galop+ gamma gamme+
+            gants garde+ garer gares gazon+ gecko+ gelée+ geler génie+ genou genre+ gerbe+ germe+ geste+ gilet+ givre+ glace+ gland+ globe+ golfe+
+            gomme+ goûts grâce+ grain+ grand+ grave+ grêle+ groin+ guide+ harpe héron héros hêtre hibou hiver hôtel houle huile idéal idées idole+
+            image+ impôt+ index jalon+ jambe+ jarre+ jauge+ jaune+ jeter jetés jeton+ jeudi+ jeune+ joies joint+ jouer jouet+ jours joyau juger juges
+            jurer juste+ karma kayak+ koala+ lacet+ lagon+ laine laits lampe+ lance+ lapin+ large larme+ larve+ laser+ latex latte+ laver leçon+ légal
+            léger lente+ lever+ lèvre+ liane+ libre liens ligne+ ligue+ lilas linge+ lions liste+ livre+ local loger louer loupe+ lourd+ loyal loyer+
+            lueur+ luire lunch+ lundi+ lunes lupin+ lutin+ lutte+ lycée+ maçon+ magie+ magma mains maire+ malle+ maman+ mamie manga+ manie+ mardi+
+            marée+ marge+ marin+ maris masse+ match+ matin+ mauve+ melon+ mener merci mères merle+ messe+ métal météo métro+ meute+ micro+ midis
+            mille+ mince+ miner mines miser mises mitre+ mixer mixte+ modem+ modes moins monde+ monts moral morue+ motif+ moule+ moyen+ muets mural
+            mûrir musée+ mythe+ nacre+ nager nappe+ natal+ natif naval neige+ nette+ neveu niche+ nièce+ noble+ nœud+ noirs noise+ norme+ noter notes
+            nôtre+ nouer noyau noyer+ nuage+ nuits nuque+ oasis obéir objet+ océan+ octet+ odeur+ offre+ olive+ ombre+ oncle+ ongle+ opéra+ opter
+            orage+ ordre+ orgue orner oubli+ ouest outil+ outre+ ovale pacte+ pages pains panda+ panel+ panne+ parcs parer paroi+ parts pâtes patin+
+            patte+ paume+ pause+ payer pêche+ peine+ pelle+ pente+ pépin+ pères péril+ perle+ perte+ peser petit+ peurs phare+ phase+ photo+ piano+
+            pièce+ pieds piège+ piété pilot+ pince+ pique+ piste+ pivot+ place+ plage+ plans plats plein+ plier plomb+ pluie+ plume+ poche+ poêle+
+            poème+ poète+ poids poing+ point+ poire+ polir pomme+ pompe+ ponts porte+ ports poser poses poste+ pouce+ poule+ pouls prêts prier prime+
+            prise+ privé+ proie+ promo+ prose+ prune+ puits purée+ quart+ quête+ queue+ races radar+ radio+ radis rampe+ rangs ratio+ rayon+ récit+
+            récré+ recul+ refus règle+ règne+ reine+ rente+ repas répit+ repli+ repos reste+ resto+ rêver rêves revue+ rhume+ riant riche+ rifle+
+            rires rival river rives robes robin+ robot+ rôles roman+ roses rouge+ route+ royal ruban+ rubis ruche+ rugby+ ruine+ rural sable+ sabre+
+            sages salle+ salon+ salut+ samba+ santé sapin+ satin+ sauce+ saule+ savon+ scène+ score+ selon semer sépia+ série+ serre+ seuil+ seuls
+            short+ siège+ signe+ singe+ sirop+ sites socle+ sœur+ soies soins soirs solde+ somme+ sonde+ songe+ sorte+ sorts souci+ soupe+ sourd+
+            spore+ sport+ stade+ stage+ stand+ stock+ style+ stylo+ subir sucre+ sueur+ suite+ sujet+ super tabac+ table+ tâche+ taire talon+ tango+
+            tante+ taper tapir+ tapis tarif+ tarot+ tarte+ tasse+ tempo temps tenir tente+ tenue+ terme+ terre+ têtes texte+ thème+ tigre+ tirer
+            tissu+ titre+ toile+ toits tonne+ torse+ torts total tours toute trace+ train+ trait+ trame+ trier tronc+ trous tuile+ turbo+ tuyau types
+            union+ unité+ usage+ usine+ usuel utile vache+ vague+ vains valet+ valse+ valve+ vaste veine+ venir vente+ vents venue+ vénus verbe+
+            verre+ verts vertu+ veste+ vidéo+ vider vieux vigne+ villa+ ville+ virus viser vison+ vital vitre+ vivre vocal vodka+ vogue+ voies voile+
+            volée+ voler volet+ voter vôtre+ voyou+ vrais wagon+ zèbre+ zeste+ zones
+
+            // 6 lettres
+            abbaye+ abolir abrégé+ absent+ absolu+ abuser acacia+ acajou+ accent+ accord+ acteur action+ actuel+ adorer adroit adulte+ aérien agence+
+            agenda+ agiter agneau alarme+ alcool+ alcôve+ alerte+ allier allure+ alpage+ amande amende+ amener amical amiral amitié amuser ananas
+            ancien+ animal animer anneau annexe+ annuel aplomb+ apport+ arcade archer+ ardent+ ardeur+ argent+ argile+ armure+ artère+ aspect+ assaut+
+            astuce audace aurore+ autant auteur autour avaler avance+ avenir+ avenue+ averse aviser avocat avoine avouer bagage baisse+ balcon balise+
+            ballet+ ballon bambou banane+ banque+ barque+ barrer basket+ bassin bateau battre beauté+ berger+ besoin+ beurre+ billet blague+ blessé+
+            blouse+ bobine+ bonbon bonnet border bottes bouche+ boucle bouger bougie boulet+ bourse+ bouton boxeur+ braise+ brebis brique+ briser
+            broche+ bronze+ brosse+ brûler budget+ buffet+ bureau cabane+ cabine+ cacher cachet+ cactus cadeau cadran+ cahier+ caisse+ calcul+ calmer
+            camion camper campus canapé canard canton+ capter carafe+ carmin+ carnet carton+ casier+ casino+ casque+ casser cassis castor causer
+            cendre+ centre+ cercle+ cerise certes cesser chaîne+ chaise+ chalet chance+ change+ charge+ charme+ chasse+ chaton chemin chèque+ cheval
+            cheveu chèvre+ chimie+ chœur+ cigare+ ciment+ cinéma+ cirque ciseau citron claque+ clarté+ classe+ cliché+ client climat+ clique+ cloche+
+            cobalt+ cocher+ cochon+ coffre cognac+ colère+ coller collet+ combat+ comète comité+ commun+ compas compte+ consul+ contre+ convoi+
+            cookie+ copain copier corail cordon+ cosmos coteau couche+ coucou+ couler couper couple+ coupon+ courbe+ courir course+ cousin crayon
+            crédit+ croire croisé+ croûte+ cuisse+ cuivre+ danger+ danser debout décade+ décent déchet+ dedans défaut+ défier dégoût+ dehors délire+
+            demain départ+ depuis désert+ design+ dessin dessus destin+ détail+ détour devant devoir+ diable+ dictée dindon+ direct+ disque+ divers
+            dollar+ domino donnée+ donner dormir dosage+ douane double+ douche+ douter dragon éclair écluse+ écorce+ écoute+ écrire écurie+ éditer
+            effort+ église+ élever élixir+ empire+ emploi+ encore enfant énigme énorme entier+ entrée+ entrer envers envier épaule+ épique éponge
+            époque+ équipe erreur+ escale+ espace+ espèce+ espion+ espoir esprit+ étable+ étoile étroit évader éviter examen excuse+ exiger expert+
+            façade facile faible faille+ faisan+ fameux farine+ faveur+ favori+ fermer fiable fiasco+ fidèle+ fierté+ fièvre+ figure+ filtre+ fiscal
+            flacon+ flamme+ flaque flèche fleuve+ flocon flotte fluide+ fonder fondre fondue forcer forger format+ former foudre+ fouler fourmi fraise
+            frappe+ frites fureur+ fusion+ futile gagner galant+ garage garçon+ garder garnir gâteau gauche gaufre génial gentil+ girafe glacer glaçon
+            glisse+ global gloire+ gousse+ goûter goutte+ gradin+ graine gramme+ grange granit+ grappe+ gratin+ graver gravir grille+ grippe+ grotte
+            groupe+ guérir guette+ guider guidon imiter impact+ impair+ indice+ inédit+ inégal intact intime+ invité ironie+ isoler ivoire+ jaguar+
+            jaloux jambon+ jardin jasmin+ jockey+ joueur+ joyeux jumeau jungle+ labeur+ lâcher+ lagune laisse+ laitue lancer+ langue+ lavage+ leader+
+            légion+ légume lettre levure+ lézard lichen+ limite+ lingot+ livrer livret+ loisir louche loutre+ lutter madame maigre+ mairie+ maison
+            maître+ majeur+ malade+ malice+ manche+ manger mangue+ manier manoir+ manque+ manuel marais marbre+ marche+ marier marine+ marque+ marron
+            masque massif+ membre+ menace+ ménage+ mental menthe+ mentir menton+ mesure+ métier+ mettre meuble mignon+ milieu minuit+ minute+ mirage+
+            miroir+ mobile+ modèle module+ moitié+ moment+ montée+ monter montre moquer moteur mouche+ moulin mousse mouton muguet+ muscle+ museau
+            mutuel+ nageur+ naître nation+ nature+ navire neutre+ niveau nombre+ nommer normal notice+ notion+ nougat nuance numéro+ œuvre office+
+            offrir oignon+ oiseau onglet+ opérer option+ orange organe+ orient ouvrir paille palais panier papaye+ papier paquet+ parade pardon+
+            parent+ parfum parier parler+ parole partie+ partir passer pastel+ patrie+ patron+ pauvre+ paysan+ pendre pensée penser percer perdre
+            permis persil+ peuple+ phrase+ pierre+ piéton+ pigeon+ pilier+ pilote pilule+ piment+ piolet+ piquer placer plaire plaque+ plutôt podium+
+            poésie+ pointe+ pointu poivre police+ pollen+ pomper portal porter postal poster+ potage+ poteau potion+ poudre+ poulet poumon+ poupée
+            poutre+ précis prénom+ presse+ prêter prêtre+ preuve+ prière+ prince+ priver procès proche+ profil+ profit+ projet+ propre+ public+ puiser
+            pureté+ pyjama+ python+ quiche+ rachat+ racine+ raisin raison+ rameau rangée+ ranger+ rapace+ rapide rappel+ rasoir+ râteau ration+
+            ravage+ réagir récent record+ reflet refuge+ regard+ régime+ région+ régler regret+ relais relief+ relire remise+ renard rendre renvoi+
+            report+ requin réseau rester résumé+ retard rétine+ retour+ réveil revenu+ revoir rideau risque+ rivage rocher rompre roseau rosier
+            rouage+ rouble+ rouler rumeur+ rythme+ sachet safran+ saisir saison salade samedi+ saumon+ sauter sauver savant saveur+ savoir+ schéma+
+            script+ séance+ second+ secret+ séjour+ sentir sermon+ serrer servir sésame+ siècle+ sieste signal signer simple sirène skieur slogan+
+            social soirée soldat+ soleil solide sombre+ sommer sommet+ sonder songer sonner sonnet+ sorbet sortie+ sortir souper+ souple source souris
+            sphère+ sprint+ square+ stable statue statut+ studio+ succès suivre survie+ taille+ talent tandem+ tantôt+ teinte+ témoin+ temple+ tendon+
+            tendre tennis tenter tester ticket+ timbre timide tirade+ tirage+ tiroir tisane tomate tomber torche tortue touche+ toupie tourte tracer
+            trafic+ trajet trésor tricot triple triste+ trombe+ troupe+ truffe truite tulipe tunnel ultime unique urbain+ urgent utopie+ vaccin+
+            valeur+ valide+ valise vallée valoir vapeur varier veille+ vendre ventre+ verbal verger vérité+ verser viaduc+ viande+ violet+ violon
+            virage visage+ vision+ visite+ vivant+ voiler voisin volant volcan+ voleur+ volume+ voyage voyant+ whisky+ zigzag
+
+            // 7 lettres
+            abeille+ aborder abricot+ abriter absence+ absurde+ accéder accueil+ acheter achever acteurs activer actrice+ adapter adjoint+ admirer
+            adopter adoucir adresse+ affaire+ affiche+ agneaux agrafer ailette+ aimable aisance+ ajouter ajuster alerter algèbre+ aligner aliment+
+            alléger allumer altesse+ amandes amateur+ amitiés amorcer ampleur+ ampoule amusant+ analyse+ ancêtre+ anémone+ anglais angoras annonce+
+            antenne+ antique+ apaiser appeler appétit+ appuyer arbitre+ arbuste+ arcades archets archive+ ardoise+ argenté armoire arrêter arrière+
+            arrivée+ arriver arrondi+ arroser article+ artisan+ artiste+ aspirer asseoir assurer astuces atelier+ athlète attaque+ attendu+ attente+
+            attirer auberge+ auréole+ auteurs autobus autocar+ automne+ avancer averses avocats azalées bagages baigner balance+ balayer balcons
+            baleine ballade+ ballons bambins bambous bandeau banquet+ baptême+ barbier+ baroque+ barrage+ bascule+ basilic+ bassins bateaux batteur+
+            bavette+ beffroi+ beignet berceau bergère+ berline+ bermuda+ biberon+ bientôt billard+ billets biscuit bizarre blouson+ boisson+ bonbons
+            bonheur+ bonjour bonnets bonsoir+ bordure+ bosquet+ bottine+ bouchée+ boucher+ bouchon+ boucles boudoir+ bouffon+ bougies bouleau bouquet
+            bouquin bourdon boutons branche+ briller brioche brochet+ brocoli+ bronzer brouter brownie+ bruiner bruyant buisson cabinet+ cadeaux
+            cadenas cadence+ caillou calèche+ câliner calmant camions campeur+ canapés canards canaris candide+ cantine+ capable capital caprice+
+            capsule+ capture+ capuche+ caramel caresse+ carnets carotte carreau cascade caserne+ castors caverne+ célèbre céleste cellule+ central
+            cerceau cerises certain cerveau chalets chaleur chambre+ chameau chamois changer chanson chanter chapeau charade+ charger chariot+ charmer
+            charrue+ château chatons chemins chemise+ chevaux cheveux chiffon+ chiffre chignon chimère+ choisir chorale+ cigales cigogne circuit+
+            cirques citadin+ citoyen+ citrons clairon+ classer clavier+ clément clients cligner clocher cloison+ clôture+ cocarde+ coffres coffret
+            colibri+ collant+ collège+ collier colline colombe+ colonel+ colonie+ colonne+ colorer colorié coloris colosse+ comédie comètes comique+
+            commode+ complet+ composé+ compote+ compter concept+ concert+ concret conduit+ confier confort+ conique+ conseil+ console+ contact+
+            content+ contenu+ conteur+ continu contour+ contrat+ convexe convive+ copains copeaux corbeau cordage cordier+ cornets corsage+ cortège+
+            costume coucher+ couette couleur couloir+ couplet+ coupole+ coupure+ courage+ courant+ coureur+ cousine+ cousins coussin couteau coutume+
+            couture+ couvert couvrir crapaud+ cratère+ cravate+ crayons creuser criquet+ cristal crochet+ croiser croquer croquis crouton cuisine
+            cuisson+ culotte+ culture+ curieux cuvette+ cymbale+ dahlias danseur+ dauphin débuter déceler décider décollé décorer décrire défaire
+            défense+ définir déjouer délicat+ demande+ démêler demeure+ déplacé+ déposer dernier+ désirer dessert+ dessins dessous détente+ détours
+            détroit+ devenir+ deviner diadème diamant+ dictées dînette+ diplôme diriger discret+ diviser dizaine+ docteur+ domaine+ dominos dompter
+            dortoir+ dossier+ douanes doubler doublon+ douceur+ dragons drapeau drapier+ dresser droites durable ébauche+ écaille échange+ écharpe
+            échelle échelon+ éclairs éclater éclipse+ écolier économe+ écouter écuelle+ écusson+ édifice+ éditeur+ édition+ édredon+ égalité+ élancer
+            élargir élégant élément+ ellipse+ embryon+ emmener émotion+ employé+ emprunt+ encadré+ enclume+ encrier+ endives endroit+ énergie+
+            enfance+ enfants enfiler engager énigmes enjouer enlever enneigé enquête+ ensuite entente+ entière+ entrain+ envahir environ+ envoler
+            envoyer épargne+ épingle+ épisode+ éponger éponges épouser épreuve+ équipée+ équiper équipes escrime+ espérer espoirs essayer essence+
+            essuyer estampe+ estomac+ estrade+ établir étagère étalage+ étendre étendue+ éternel étoffes étoiles étonner étourdi+ étrange+ étudier
+            évasion+ éveillé+ évident évoluer évoquer examens exemple+ exercer exploit+ exposer express extrait+ extrême façades facteur facture+
+            faïence+ falaise+ famille+ fantôme+ farceur+ féminin+ fenêtre+ fermier+ fertile feuille février+ ficeler ficelle+ fichier+ fiction+
+            figuier+ finesse+ flamant flaques flatter flèches fleurir flocons flotter flottes fondues footing+ formule+ fortune+ fossile+ fougère
+            fouille+ foulard foulées fourmis fournir fragile fraises franche frapper freiner frelons fresque+ frisson+ friture+ fromage+ frontal
+            frotter fureter gagnant+ galaxie+ galerie+ galette galoche+ galoper gambade+ gamelle+ garages gardien+ gâteaux gaufres gazelle+ gazette+
+            général gestion+ girafes girolle+ glaçage+ glacier+ glaçons glaïeul+ glisser gobelet goéland gondole+ gorille+ goûters graines grandir
+            granges gratuit graveur+ gravier+ gravité+ gravure+ grelots grenade grenier+ griffes griller grillon+ grimace+ grimper griotte+ grognon
+            grottes gruyère+ guépard+ guichet+ guidons guitare+ gymnase+ habillé habiter hamster haricot harpons hasards herbier hermine héroïne
+            heureux hochets homards honneur horaire horizon horloge immense imposer imprévu+ inconnu+ initial initier inscrit+ insecte+ insérer
+            insigne+ inspiré+ instant+ intense intérêt+ interne+ inutile+ inviter invités italien+ jaillir janvier+ jardins javelot+ joindre jongler
+            journal journée+ juillet+ jumeaux jumelle jupette+ justice+ karaoké+ kimonos kiosque+ klaxons lagunes lainage+ laisser laitier+ laitues
+            lampion+ langage+ largeur+ laurier+ lavabos lavande+ lecteur+ lecture+ légende+ légumes léopard+ lettres lézards liaison+ libérer liberté+
+            licence+ licorne+ limiter liqueur+ liquide+ liseron+ lisière+ logique+ loisirs loterie+ louches lucarne+ luisant lumière+ lunaire+ lunette
+            lustres luthier+ lutteur+ lyrique macaron+ machine+ magasin+ magique maillon+ maillot+ maisons manière+ manteau marcher marelle mariage+
+            marmite+ marquer marrons marteau masques matelas matelot matière+ matinée+ mauvais maximum+ médecin+ meeting+ mélange+ mélodie+ mémoire+
+            mention+ mériter mésange message+ mesurer météore méthode+ metteur+ meubles meunier+ mijoter milieux millier+ mimosas minéral minimum+
+            miracle+ mission+ mistral+ mitaine mixeurs modèles moderne+ modeste+ moineau moisson mondain+ mondial monnaie+ monocle+ montant+ montrer
+            montres monture morceau moteurs mouette moufles mouillé moulins mousses mousson+ moutons murmure+ muscade+ musette+ musical musique+
+            mystère+ nacelle+ nageuse naseaux naturel+ navette navires neigeux nombril+ notable+ notaire+ nougats nouille+ nourrir nouveau nuances
+            obtenir occuper octobre+ odorant œuvres oiseaux olivier+ ombrage+ opinion+ opposer optique+ orageux oranger oranges orateur+ oreille+
+            origami+ origine+ orteils otaries oublier ouragan+ oursins ouverts ouvrage+ ouvrant ouvrier+ oxygène+ pailles paletot+ palette+ palmier
+            panache+ paniers panneau papiers papyrus parades paradis parapet+ parasol parfait+ parfois parfums parloir+ parodie+ paroles parquet+
+            parrain+ partage+ partout passage+ passeur+ passion+ patates patient+ patiner paysage+ pêcheur+ pédaler pédales peigner peindre peintre+
+            pèlerin+ pélican+ pelotes pelouse+ peluche pendant+ pendule+ péniche+ pensées penseur+ pension+ perdrix période+ pétrole+ phoques picorer
+            pieuvre+ pilotes pinceau pintade+ pioches piquant piquets pirates pirogue+ piscine pivoine placard+ plafond plaines plaisir+ planche
+            planète planeur+ planter plantes plateau platine+ plonger plumage+ plumeau plumier+ pluriel poignée+ poignet+ poireau poisson+ poivrer
+            poivron polaire+ pommade+ pommeau pommier pompeux pompier+ pompons portail+ porteur+ portion+ positif postier+ potable potager poterie+
+            potiron+ poulain poulets poupées pourpre+ pousser poussin pouvoir+ prairie praline préface+ prélude+ prendre présage+ présent presque
+            presser prévoir produit+ profond+ progrès prouver prudent+ prunier publier pupille+ pupitre+ puzzles qualité+ quatuor+ quelque quilles
+            quitter radeaux radieux raisins rameaux ramener rapides rapport+ râteaux raviole+ ravioli+ rayures réalité+ recette+ réciter récolte+
+            récréer recueil+ reculer réduire reflets réforme+ refrain régates réjouir relever reliure+ rempart+ remplir renards renfort+ renouer
+            rentrée+ rentrer réparer répéter réponse+ reposer reptile+ requête+ requins réserve+ respect+ ressort+ résumer retards retenir retirer
+            retrait+ réunion+ réussir réveils révéler revenir revenue+ rêverie+ revêtir rideaux rigoler rigueur+ riposte+ rivages rivière+ robinet+
+            rochers ronfler rosiers rouleau routier+ royaume+ royauté+ ruchers ruelles sablier sachets sagesse+ saisons salades salaire+ salière+
+            sandale sardine sauvage+ sauveur+ savants science+ scooter+ secouer secours secteur+ section+ segment+ semaine semelle+ semence semoule+
+            sentier+ séparer sérieux seringa+ serment+ serpent+ serrure+ serveur+ service+ session+ siestes siffler sifflet signaux silence+ sillage+
+            sincère sirènes siroter skieurs société+ soigner soirées solaire soleils soliste+ sommeil+ soprano+ sorbets sorbier+ sorcier+ soudain
+            souffle+ souhait+ sources sourcil+ sourire+ soutien+ souvent spatule+ spécial spirale+ sportif+ station statuer statues steppes strophe+
+            sublime+ subtile sucette+ sucrier+ suivant+ superbe+ support+ suprême surface+ surfeur+ surtout syllabe+ symbole+ syntaxe+ système+
+            tableau tablier+ tailler talents tambour tanière+ tartine taureau tempête+ tension+ terrain+ terreau terrier+ terroir+ textile+ théâtre+
+            théière théorie+ timbale+ timbres timides tireurs tiroirs tisanes tissage+ toiture+ tomates tombola+ tonneau topazes torches torrent
+            tortues toucher+ toupies tournée+ tourner tournoi+ tourtes trainer traiter trajets tramway tranche+ transat+ trapèze travail+ travers
+            trèfles trésors tresses tribune+ tricher tricots triplés trophée+ trotter trouble+ trousse trouver truffes truites tulipes tunnels turbans
+            tuteurs typique unanime unisson+ univers utilité+ valises vallées vallons vanille+ vapeurs variant vedette+ végétal veillée+ velours
+            vendeur+ vergers verglas vermeil verrine+ versant+ version+ vertige+ vestons vigueur+ village violons virages virgule+ visible visiter
+            vitesse+ vitrage+ vitrail vitrier+ vitrine voilier voisine+ voisins voiture+ volants voleter volière+ volonté+ voltige+ vouloir+ voyager
+            voyages voyelle+ yaourts zigzags
+
+            // 8 lettres
+            abondant absorber abstrait+ académie+ accepter accorder acquérir acrobate+ activité+ addition+ adjectif+ admettre adoption+ adorable
+            adresser afficher affinité+ affirmer agnelets agrandir agréable agricole aigrette+ aiguille+ ailleurs aisément albatros alliance+ allonger
+            allusion+ almanach+ alouette+ alphabet+ altitude+ amandier+ ambiance+ ambition+ amoureux ampoules analogie+ analyser anatomie+ anecdote+
+            anguille+ annoncer annuaire+ antilope+ apéritif+ appareil+ apparent+ applique+ apporter apprenti+ approche+ aptitude+ aquarium+ araignée
+            arbalète+ arbitrer archipel+ arctique argentin argument+ armoires aromates arpenter arranger arrosage+ arrosoir+ artifice+ aspirine+
+            assiette+ assister associer athlètes atomique attacher attelage+ attendre attentif attitude+ attraper audience+ auditeur+ audition+
+            aussitôt automate+ autonome+ autorité+ autruche avantage+ aventure+ aviateur+ aviation+ baguette+ baignade+ baigneur+ baladeur+ balancer
+            baleines balustre+ bananier+ banlieue+ bannière+ banquier+ banquise+ barbecue barboter barrière+ bâtiment+ batterie+ bavarder beaucoup
+            beignets bénéfice+ béquille bétonner bienfait+ bienvenu+ bilingue+ biologie biscotte+ biscuits blaireau blanches blanchir boiserie+
+            bonhomme bonjours bordeaux bouclier+ bougeoir+ bouillon+ boulette+ bouquets bouquins bourdons bourgade+ bourgeon+ boussole+ boutique+
+            bracelet+ bravoure+ bretelle+ breuvage+ bricoler brillant brioches brisures brochure+ broderie brouette+ bruitage+ bruyères bûcheron+
+            buissons bulletin+ cabanons cabriole+ cachette+ caissier+ calculer camarade+ caméléon+ campagne+ campeuse+ candidat+ canicule+ cannelle+
+            cannette+ cantique+ capacité+ capitale+ capuchon+ caramels caravane+ cardigan+ carillon+ carnaval carottes carreler carrosse+ cartable
+            cascades causerie+ cavalier+ ceinture+ célébrer centaine+ céréales cerfeuil+ cerisier+ chaleurs champion+ chanceux chandail+ chansons
+            chanteur+ chantier+ chapeaux chapelet+ chapelle+ chaperon+ chapitre+ charmant chasseur+ chatière+ chauffer chaussée+ chausson+ cheminée+
+            chenille+ chercher chevalet+ cheville chevreau chiffres chignons chimique chimiste+ chinoise chocolat chouette+ cigognes cinéaste+
+            circuler citadine+ citation+ citronné classeur+ clavecin+ clémence clochers cocktail+ cocotier cocottes coffrets coiffeur+ coiffure+
+            collecte+ collègue+ colliers collines colorier combiner comédien+ comédies commande+ commerce+ communal compagne+ comparer complexe+
+            complice+ composer comptine+ comptoir conclure concorde+ concours conduire confetti+ conforme confrère+ conquête+ conserve+ consigne+
+            consoler consommé+ constant contenir conteuse+ contexte+ contrôle+ convenir coquette+ coquille+ corbeaux cordages corniche+ corridor+
+            corriger corsaire+ cosmique costumes couchant+ couettes couleurs coulisse+ coureuse+ couronne+ courrier+ courtois cousette+ coussins
+            couverts créateur+ création+ créature+ crémerie+ crevette crinière critique+ croquant+ cueillir cuillère cuisiner cuisines cultiver
+            culturel curieuse+ cyclamen+ cyclisme cycliste+ cylindre+ danseuse+ dauphins déborder débutant+ décembre+ décharge+ déchirer décision+
+            déclarer découper dédicace+ défendre déguiser déjeuner délicate+ délivrer demander démarche+ demeurer dentelle+ dentiste+ dépasser
+            déplacer déployer dérouler derrière+ descente+ désigner désordre+ dessinée dessiner destinée+ diadèmes dialecte+ dialogue+ diamètre+
+            dimanche+ diminuer diplômes disciple+ discours discuter disposer disputer distance+ distinct divertir doctorat+ document domicile+
+            dominant+ doublure+ doudoune+ douillet+ douzaine+ dragonne+ duchesse+ écailles écarlate+ échanger échapper écharpes échelles éclairer
+            éclatant éclosion+ écolière+ écoliers économie+ écriture+ écrivain+ écumoire+ écureuil+ efficace efforcer électeur+ élection+ électron+
+            élégance+ éléphant+ éloigner éloquent emballer embarras embellir émeraude+ émouvant empereur+ employer emporter encadrer endormir enfantin
+            enrichir enseigne+ ensemble+ entendre entourer entracte+ entrepôt+ épanouir épargner épervier+ éphémère+ épinards éplucher éprouver
+            équateur+ équation+ équerres équestre équinoxe+ équipage+ ermitage+ escalade+ escalier+ escargot espagnol+ espiègle+ esquimau esquisse+
+            estuaire+ étagères éteindre étendard+ éternité+ étoilées étonnant étranger+ étreinte+ étudiant+ éveiller éventail+ évidence+ examiner
+            exclusif+ exécuter exercice+ exotique exprimer extraire fabrique+ fabuleux facilité+ façonner facteurs faisceau familial familier fanfares
+            faubourg+ fauteuil favorite+ fermière+ festival+ feuilles feuillet+ figurine fillette+ flamants flambeau flanelle+ flânerie flottant
+            flûtiste fonction+ fontaine+ football forgeron+ formuler fouettés fougères fouiller foulards fourneau fourrure+ fraction+ fragment+
+            fraisier+ français franchir fréquent frimaire+ fruitier+ gaillard+ galettes gambader garantie+ garantir gaufrier+ gendarme+ généreux
+            géologie géomètre+ géranium+ girofles glissade glorieux gobelets goélands goélette+ gommette gothique+ gourmand+ gracieux grandeur+
+            gratuité+ grenades grillade grillage+ grimpeur+ guerrier+ gymnaste+ hamsters harpiste hautbois hérisson hiberner histoire hivernal
+            horloger horloges identité+ illusion+ illustre+ imaginer immédiat immeuble+ immobile immortel+ impérial imprimer incident+ incliner
+            indiquer individu+ infinité+ informer infusion+ inscrire insister inspirer instable instance+ instinct+ institut+ intégral intimité+
+            intitulé+ intrigue+ inventer italique+ jacinthe+ japonais jardiner jeunesse+ jonction+ jonglage+ jongleur+ jumelles justesse+ laitière+
+            lanterne+ légèreté+ lentille+ libraire+ limonade lionceau littoral location+ logement+ logiciel+ lointain+ longueur+ lumineux lunettes
+            mâchoire+ magazine+ magicien+ maintien+ maîtrise+ manteaux manucure+ maquette marchand+ marchant marelles marinade+ maritime marmotte
+            marquise+ marraine+ mascotte+ matelots matériel+ maternel maturité+ médaille médecine+ meilleur+ mélanger membrane+ mercredi+ meringue+
+            mésanges messager+ météores milliard+ ministre+ mitaines mobilier+ mobilité+ mocassin+ modestie+ modifier moelleux moissons molécule+
+            mollesse+ monarque+ monopole+ monotone monsieur montagne montures monument+ moquette+ mosaïque mouchoir+ mouettes moulinet+ mousseux
+            moutarde+ multiple+ muraille+ murmurer musicien+ myrtille mythique nageuses natation nautique navettes naviguer négocier nénuphar+
+            nettoyer noblesse+ nocturne+ noisette+ nombreux notation+ nourrice+ nouvelle+ novembre+ objectif+ observer obstacle+ occasion+ oculaire+
+            officiel+ officier+ offrande+ ombrelle+ omelette opérette+ orangers oratoire+ orchidée ordonner oreiller+ oriental orienter original
+            ornement+ ouistiti paisible palmiers palourde+ pancarte+ panoplie+ panorama pantalon+ panthère+ papillon paquebot+ parabole+ paradoxe+
+            paraître parasols parcelle+ parcours parfaire parfumer partager parvenir passager+ passoire+ pastèque pastille+ patauger paternel
+            patience+ paupière+ pavillon+ pédalier+ peignoir+ peinture peluches pénétrer perchoir+ perplexe+ perruche+ perruque+ personne+ pétition+
+            peuplier+ physique+ pianiste+ pingouin+ pionnier+ piquants piscines pistache+ pivoines plafonds plagiste+ plaisant plancher+ planches
+            planètes plombier+ plongeon+ plongeur+ pluvieux pochette+ poétique poitrine+ poivrons policier+ pommiers ponctuel portatif portière+
+            portrait+ position+ posséder possible potagers poulains poulette+ pourtant pourtour+ poussins prairies pralines pratique+ précéder
+            précieux préciser préférer préparer présence+ présents pression+ prestige+ prétexte+ prévenir primaire+ principe+ probable problème+
+            procéder prochain+ procurer profiter prologue+ promener promesse+ prononcé+ propager proposer prospère protéger proverbe+ province+
+            prudence pruniers puissant pyramide quantité+ quartier+ quenelle querelle+ question+ raclette+ raconter rajeunir ralentir ramasser
+            rapidité+ rappeler raquette rarement rassurer réaction+ réaliser rebondir recevoir réclamer récolter recopier recourir refléter refrains
+            regagner regarder régional registre+ réglisse+ régulier+ relâcher relation+ remarque+ remettre remonter remorque+ renommée+ renoncer
+            répandre repasser répondre reporter+ réserver résident+ résister résonner résoudre respirer résultat+ rétablir retouche réussite+
+            revanche+ revendre révision+ richesse+ ridicule+ rigolade+ rotation+ rouleaux rubrique+ ruisseau rustique sabliers sandales sandwich+
+            sanglier+ sardines sauteuse+ savonner scénario+ scolaire+ scorpion+ sculpter sécurité+ semaines semestre+ sensible sentence+ sérénade+
+            sérénité+ sifflets signaler skieuses skippers sobriété+ solennel solidité+ solitude+ solstice+ solution+ sommaire+ sonnerie+ sonnette+
+            sonorité+ soucoupe+ soufflet+ soulever soupière+ sourdine+ souriant soutenir souvenir+ spontané standard+ stations stimuler studieux
+            suggérer supposer sûrement surfeuse+ surprise+ sycomore+ symétrie+ symptôme+ synonyme+ synthèse+ tablette tabouret tactique+ tailleur+
+            talisman+ tambours tapisser tartines teinture+ tendance+ terminer terrasse+ terrible théâtral théières théorème+ timidité+ tiramisu+
+            toboggan toilette+ tonalité+ tondeuse+ tonnerre+ torchons torrents totalité+ toujours tourelle+ tourisme touriste+ tournant+ tracteur+
+            traction+ traduire traîneau tramways tranchée+ trancher trapèzes trembler tremplin+ triangle+ tribunal tricoter trilogie+ triomphe+
+            trottoir+ troupeau trousses tuniques uniforme+ utiliser vacances vaillant vaisseau valseuse+ variable variante+ véhicule+ vendange
+            vendeuse+ vendredi+ ventiler vérifier vertical vêtement+ victoire+ vieillir vignette+ vignoble+ villages vinaigre+ violette+ virtuose+
+            visiteur+ vitalité+ vitrines vivacité+ vivement vocation+ voiliers volaille voltiger voyageur+ vraiment wagonnet+ zodiaque+ zoologie
+            zoologue
+
+            // 9 lettres
+            abondance accélérer accomplir accordéon accrocher accroître acrobatie actualité admirable admiratif admission affection affichage
+            agrafeuse aiguiseur alimenter allégorie allumette alpinisme alpiniste aluminium amabilité ambassade ambitieux améliorer amplitude
+            amusement animation antiquité apparence appendice applaudir appliquer apprécier apprenant apprendre approcher aquarelle aquatique
+            araignées archaïque ardemment artichaut ascendant ascension assemblée assembler assurance astronome atteindre attention attentive
+            attirance attribuer aubergine audacieux augmenter autoriser autoroute autrefois autrement autruches avalanche avocatier baignoire
+            balayette ballerine banquette barbecues baromètre barquette basilique béquilles bijoutier biographe blancheur bonnement botanique
+            botaniste boulanger boulevard bousculer bouteille brasserie bricolage bricoleur brigadier brillante brindille brochette broderies
+            bronzette brouillon buanderie cabriolet cacahuète cafetière camembert campanule campement capitaine caractère caressant cargaison
+            carnavals carrefour carrelage cartables cartonner cartouche casquette casserole catalogue catamaran catégorie cavalière célébrant
+            célébrité centurion cérémonie certitude chaloupes champagne champêtre chandelle chapiteau charpente charrette châtaigne châtelain
+            chauffage chauffeur chaumière chaussure chercheur chevalier chevelure chevilles chevreuil chocolats choristes chronique chuchoter
+            citadelle clairière classique clavicule clientèle clignoter cliquetis cocotiers coiffeuse collation collectif colonnade coloriste
+            combattre commander commencer commenter compagnie compagnon compenser compétent compléter composant comptable comptoirs concevoir
+            concilier concombre condition confiance confirmer confiture confondre connaître connexion conquérir consacrer conscient conserver
+            constante constater consulter continent continuel continuer contraire contraste contrôler convertir corbeille cornemuse cornichon
+            costumier côtelette cotonnade couleuvre courageux courgette couronner coutumier couturier couvercle couvertes créatrice crevettes
+            crinières crocheter crocodile croisière croissant croquette cuillères cuisinier curiosité dangereux davantage décoratif découpage
+            découvrir défenseur définitif déjeuners délicieux démontrer descendre désirable désormais détourner devinette différent difficile
+            diffusion digestion dignement diligence dimension dinosaure diplomate directeur direction dirigeant distraire diversion diversité
+            documents doucement dynamique échiquier éclairage éclaircie éclaircir écrevisse edelweiss éducation effectuer également églantine
+            élastique éloquence emballage embarquer embrasser embrasure empreinte enchaîner énergique enfantine enseigner entourage entraîner
+            entretien enveloppe envergure envisager épaisseur équilibre équitable érudition escargots espérance esquimaux essentiel étincelle
+            étiquette étourneau événement évocation évolution excellent exception excursion exécution existence expansion expliquer extension
+            extérieur extrémité fabricant fabriquer faciliter fantaisie farandole fauteuils favorable favoriser féliciter fermeture fertilité
+            feuillage feuilleté fièrement figurines financier firmament flamboyer flâneries floraison flottille flûtistes follement fondateur
+            fondation fondement forestier formation fortement fragilité fraîcheur framboise franchise fréquence friandise frimousse frontière
+            gardienne géographe géométrie glissades glissoire glossaire gourmande gourmette gouttière gouverner grammaire grandiose graphique
+            gratitude grenadier grenadine grignoter grillades groseille guirlande habillage habitable harmonica horoscope hortensia humoriste
+            idéaliste identique illustrer imitation immensité impartial important impulsion inattendu incertain industrie inférieur infirmier
+            influence ingénieur ingénieux innocence installer instruire intégrité intellect intensité intention intérieur intuition inventeur
+            invention inventive invisible jardinage jardinier jonquille judicieux juridique justement justifier kangourou laborieux langouste
+            largement lendemain lentement libellule librairie librement limonades livraison longévité longitude longtemps luminaire madeleine
+            magistrat magnanime maintenir maisonnée maîtresse maîtriser majuscule mandarine manifeste mannequin manœuvre manuscrit maquettes maquiller
+            marathons marchande marmelade marmottes mascarade massepain mécanique mécanisme médailles médaillon mélodieux mélodique mémorable
+            ménagerie menuisier merveille messieurs métaphore météorite métropole miellerie migration miniature ministère minuscule minuterie
+            minutieux mirabelle monarchie monologue montagnes mosaïques motocycle moustache moustique mouvement multitude municipal myrtilles
+            naissance narcisses narrateur narration nectarine nettement nettoyage noisetier notoriété nougatine nouveauté numérique obélisque
+            océanique olympique omelettes opération optimisme orangeade orchestre orchidées ordinaire organique organiser organisme ouverture
+            pacifique palmeraie panoramas pantoufle papeterie papillons parachute paradoxal parallèle parapente parapluie parchemin parcourir
+            pardonner paresseux parfumeur parlement particule partition passeport passionné pastèques patineuse patinoire pâtissier pédagogue
+            peintures pellicule pendentif péninsule perceuses périmètre permanent permettre perpétuel perroquet personnel persuader pharmacie
+            phénomène physicien piédestal pirouette placement plaisance plastique plongeoir plongeuse pointillé policière politesse politique
+            populaire portugais postérité potagères potentiel poursuite poussière pratiquer préambule précédent précision présenter préserver
+            président prévision prévoyant princesse principal printemps privilège processus programme prolonger promenade promeneur promettre
+            promotion prononcer prophétie propriété protocole prototype provision provoquer proximité publicité puissance pyramides quadruple
+            qualifier quenelles quinzaine quotidien raccourci raisonner randonnée rapporter raquettes rassurant rationnel rattraper ravissant
+            rayonnant récemment réception recherche récipient recouvrir rectifier rédaction redresser réduction référence réfléchir réflexion
+            refroidir régiments règlement rejoindre remarquer remercier remplacer remporter renardeau rencontre renforcer renouveau reprendre
+            réservoir résidence respecter ressortir ressource restaurer résultant retouches retourner retrouver réveiller révérence rigoureux
+            romancier rossignol rougeâtre rouspéter ruisselet salopette sapinière satellite sauvetage savoureux saxophone sculpteur sculpture
+            séduisant sélection semblable séminaire sensation sentiment septembre serrurier serviette serviteur seulement signature signifier
+            similaire sincérité singulier situation solennité solidaire solitaire sommelier somptueux souhaiter souligner souplesse souriante
+            souverain spaghetti spectacle sphérique spirituel splendeur splendide sportives stabilité statuette stratégie structure stylistes
+            substance subtilité suffisant supérieur supporter supprimer surligner surpasser sympathie symphonie tablettes tabourets tambourin
+            tapissier technique téléphone télescope télésiège tellement témoigner tendresse terrestre théorique titulaire toboggans tolérance
+            tournedos tournesol tournevis toutefois tradition transfert transport traversée traverser trentaine trésorier triathlon tricolore
+            trimestre triomphal triompher trompette turquoise unanimité universel urbanisme ustensile utilement vacancier vainqueur vaisselle
+            vanillier variation veilleuse vélodrome vendanges vénérable véritable vermillon vestibule vibration vigilance vigoureux vingtaine
+            vitamines voisinage voiturier volailles voyageuse xylophone
+            
+
+## MotPlusLongTirages
+
+            AABCDENNOU AACCEEGMNP ACDHIMNSUW AACDFHILNS EJMNNOOOTU DEEILMOQUV AADEHMRSST DEIIMMNNOS AAACLNORTV ACDIINRSTT BEEHIMNNRR CEIIOORRSS
+            ABDEGHIIRR CEEIIOPRUX DEELNOORRU CEILLOPQTU ABCDELNSSU CCEHINOORV ABEIIILLRR NOPPRSSSTU DEEEFNOSST CCEEEIMRSX EEIIIRSTUV EEIMRSSSSU
+            ABEEEMPRST ABEEMPPSTU EEEGILMNRT EEFGNQRTTU ABHIMNORTU CGILNOORSS AABEIMNTTU AOQRSTTUUU CEHIILMSTT AAEGIMMNNO ACDEELNPQR ACDHIMNOPS
+            BCDEMMNOTU ACEEEGSSSS AIIILPRSSW CDEEGHSSSU DEGILMTTUU CEEHIIIMQU AABDEELLNS AAELMMOTTU BEMNOQSSTU BCEGHIOORS DEIIILMNTT AABEEGSTTU
+            ADEIJLNRRS DEEENNPRRR DEEILOSTTT AAEENSTTTV CEEELRRSSV ABEEHLMPRU EEEEGIINRS AIILNNOTUV ABGGNOOOST ABEEMQRRTU CCEEIINSST BINOSSSTTU
+            CDEIIRRSTU ABBEGIINOR CEEEIMNORR CEGGINNNOS AABFGORSUU AAAGGNNSTT AABBEHILLT EEFIILLOTU ADEINOSUUZ EHIMNOQTUY EGIIINRTUU EEFMNNORTT
+            AACDEHMNRV AABEFLOORV ACEIMORTUU EEEEHMNPRS BEEEGINPST AADEIOPQRX EEEFGINQRU CCHINNOORV AEIIMNQTUU AEHIMQSUUX AAIINORTVV AEELORTTTU
+            ADEGGJLNOR AAEGILMMRR AEILLPUUVX DEEFINNPRT CEEINNORRR EFIMPPRRSU HINNNOSSSU AACCEEHHTU EEEIMNNTTT CEEEIIPQSU ABEILORUVX EEEFLPRRRT
+            ABEEINTTTV ACEGMNOOPU CEEEMNRSSS AAEENOSTTT CCEEIOORST EEGMSSSTUY EIORSTUUUV AABBDEGORU AAEORSUUVX AADGILLRRS DIOORRSSTU EGILMNRRSU
+            AACCEHINRV ACEHNOSSSU DEEEFHNRSU DEEMNNOQRS EEGIINNRTU ADENNOPRRR EEERRSSUUV AEGGIILLSV AAILNNOPST DEEELPPRSX AAEINQQTUU AADEEFFNOR
+            ADGMNORRSU EEILLLPPSU EIIIMNTUUX BBCEEEFINS AEEGMNPSSS DEGIILNOTU AEEELLMRRS EIINNNOOTV CIIINNNOSU FIINNOSSTU ABEIIILQSU CEEINOOTUX
+            CCEHINNORS CDEFIIMNNS CEEEEOSTTU AEEEGILLNU ACCHIMNOTU AEGLORSUUX CIIILOORSU EEFIILLRRV AAABCNNOST ACDEIIINST DEEHMOSTUU CEEFFOOQRR
+            AADEFFLNOR ACDEENNSTU AADEGLPRRT CEFFIMOORU DEIILNQRSU EFILLLORTT AACEMRSTWY AABDEGMSUU AEEEFMPRRU BDEEMNORUX EEEEGIPRST FIOORRSTTT
+            AGILMRSSTT ACHIOORSST EJOORRSTUU CELNOOOPRT DEILMRSTUU EEMMMNOTUV EEFMRSTTUU EEELMRRTTU AEGIIIMORS EEEGNNRRUV CEELLRTUUW AAIJNOOPSV
+            EGGIMNORRT ACEGIISTVV AEJLLOSSTV AEEEEFILNR EIILLMRSSV ACDFLNOPRS CIILOORSSU AAINRRSSTU AACHIMNQRT CELLOPRRRU ABILLNOPPS DEIIIMNORU
+            AEEGLLLLSZ EFIILLOSTU ACEEFGIORT AEEIMNNNOS EGHIOOQSTU EEGIIINNSS ADDEENOORS EEELPPPRTU ADEEMOSSST ADEEEGLMNT BEEILMMOSU BEIRRRRSSU
+            CCDEINNOST CCEILRRTUV AACELLMNPU CGIMOOPRST AACGHIRTTU EEEGLOOSTT AABEGHLPST DEIILQSTUU ACCNOSSTTT AAAEGIMNUZ DEEEFMRRTU ACCILMOPRS
+            EMMRRRSTUU ABDEEEILMN EEIMMRRSTT ADEIINNTTU CEEHLNPQRU DEEGOPPRRT AABLORSTTV EIIKNNORSU CEEEIMMNRT EFILLORRTU ACDEMMMNOR EEGGLNOPSU
+            CILNOOOPSS AEEINNOTTT CCELMOOPTY ADDEFNORTU
+
+            AABDEIILMT ABEIILMORR AEFGIMMNRT DDEIINORTU AIOOORRRSS ACEIMNOSSS AABEEGLTTY CEFFIILORS ABCELMPSUY ABEEELNRUV ACEIINPRRV ACEEGQSTTU
+            CCCEIMOQSU AAMNOOSSSU CELMMOPSTZ ABCEHLNNSU ACDEFORSUU CEEEHIMNPS ABCEEEORUX ACDELNRSUV AEFIIMMRRS CEFFOORSTV AAAEGRSSUV CCDEENOPRR
+            CEEILMOPRT AIOPRRSSTT ABEORRSSUV CEINOPQRRU AEHIMQRSSU ABDEGILNRU CCENNORSTT BEENPRSSSU AAELNPRSSU ACCINORSST ADEILLMNOP EEGILOPSST
+            CCDEIINNST EFIMORRSSU ACDEIINNRT DEEGIINRTT CDEELMOPSX ABEEILNQTU EEEGPRRRSV AACOORSSTU EEGILRSSSU EEEELLMOSS ADEIILOSTU EEILLLNRST
+            CCDDENOORS EGHLOORSST BCILLNOOSU AAADEGLNOS AEEINOPQRU EEIISSSSTV ACEFNORRUU CCDEELLOST ACCEGILNUV EEGGRRRSUU BCDNOORSSU ACEGIORSUX
+            CDDEEHIORS EEEEMMNORS CEEINOOSTT ACEEGGNRRS ACEEGILPST EGIPRRSSUU AAEILPPRRS AEEGLMNRTT BEGIILMOST AEIMPRSTTU CEEIMNOOOS ABEFINQRRU
+            AILLNOPSSU ABEEMRRRSU AEEMOQSTTU ACDEEHNOST ACEHIMNPRR AEEFILNNNT AEEHMQRRRU ABCEHLMRSS AEORSSUUUV EEGILLLORS AELNRSTTUV CDEIILNRSY
+            BDEINORSSU CDINOORRRS CCEEILMOPS ABEIILMNRU DEFLMNORSU DDEILMOPRS ACEFILQSUX AEFFGIILRT BEEFILLOTU EIJLLNNSTU CCEEFIILRT CEFFIILOSU
+            AEEEIRRSVV ABEFIMORST AELNOPRTUU ACEHNOPRRS EEGLMNOSSU ADEEIPPRSU DEEMNOPRRT ACDEEHILLN CEEELOOPST ABEEEILLNR ABEEPQSSTU CEEGNOSSTU
+            AAEFILOSSU ADDEELMNRS CEOORSTUUV DEEMNOSSTU EEHIOPPRTU AAAADELNSS EEGILRRSST ABCEENOPSS AACEEGILLR AAFILMNSST BCEILMMNOR AADHILNPSU
+            CDELOPSTTU BCEEIILOPR BEEGILLQSU ADEILSTTUV AABEMNPTUX BCEEEILRRR CEEEHLLSST ACDEINPSST EEILMMORSU BDELORSUUV EFHIIRRSTU CEEEPRSTTX
+            ADELOOOPRS AEEGNORUUV EEGINSTTVV DEEEIIMOST BEHIQRRSUU CDEEFIIRRT ADEGINSTTU CCEEENNSST GIINNOOPSU CEEIINOPSS DDEEORRSSV AEMNOOTUVV
+            AACDGIMNST ACEEIMNRUX AEILMNQSUU EEEFLRRSTV BCEIIORSTV CCCEIIQRTU AEEEHILSTT BEEFFIORRS EEHIPPQRSU CEEEIRSSTV EILLMORSTY ACINOORSTV
+            EIJLLMNOQU ABEEENQTTU AFIILNORSV CEELNORUUV CDEEILMNOO AEEEFQRSSU CEILMNNOTU AAEEIMRSST ACEFHIPRRU ACEOORTTUU CEMOOOPSTT AACELMRRST
+            CEEELOTTTU DELNNPRSTU AAEGGLNSTT AAABCEORTU AEIILOQSTU DEIILNOQTU ADEEIJNORR CDEINOOQSU ADEEMNNOOS EEHIMNNRRT BEELMOSSUY AELMPRRSUY
+            IMNOOOPPRT DDEEOPRSSS BDEIMNORRY BCCEEEILRT AACEILORSU CDIOORRSTU ACEILNQRTV ACEILLNOOT CEINOSTVYZ AEMPRRRSTU ABCELMOOPT BEEIPRRSUU
+            ACEELORSSV AEEMNQRRUU CCIIMNRSTU BEEILNOPTT AEEILPRSSU EEGIMMOPRS ABBCCEERSU EEGIINOOPR EEIIMNPRRV BBDEINNORS EEEGINOPSS ABDELORRUV
+            ADEEGMMNRT AEHMNOQRSU EIMOPQSTUU AABEEGGRSU EEGINOPPST ACCCDEOORS ACDEEHRRTT AEFILRSTUU AEEEILNRRS AEEMNOTUUV EEHMRSSTTU AACEGGHMNP
+            CDELLOOPSU AACDDDEINS CEMOORSTUU AEFPRRSSSU AABDEEGLLM DDEEEINTTV AEEIMMOQRS ACDEEINSUV EGILLOORTV CFNOORSTTU ABERRSTTTU EFGLNORSUU
+            ACEMNORSUU ABDEEILRTV ACEFHIINRS ACEFIILPST ABCEEFLRST AAABDELNRU AAABCEILMN BEEILOSTUV ACEEIPPRRT EEIMOPRTTU AACCEEPRRT BENOQSTUUU
+            ABCELOPTUU EEIMNNPSTT AEHHIPRSTZ ADDEENRRST BCEOORRSTT DEEFINORRT AEFILNNOST CELNOSSSUU ACEGINNSST ABCEHLNPRU AEEFLLLNSV BEENNORTTZ
+            CEEFIRSSUU ACEEHMPRTT BEGILMOPRS ADELMOOSTT CEIMOORSSY ACDIOORSTT CEGIILLLOR CEEELMPSSX
+
+            CEEIMMORSU EEEFIMNRRS EIINPRSSTV AAEGINRSTV CEINORRSUX EIINNOPRSS AEEHILLSTT AEHILNORST CDEEIILPSS ACEILPRTUV AEGINORRST AEGMNOOSTU
+            AADFILMNST CCEEILLORS EEEGLMNOTT EEEGMNORST EEINOQSSTU BEEFOPRRSV ACEEHILLSV EEIOORRRST IINOOPRSUV EIIMNNRSST CDEEEEIMNS ABEILNOPST
+            AACENNOSTT ADELOPRSUV AEEGHOPRST CDEILOSSST ADEINOQSTU CDEEIILMOS AACEILLNOS ACNNORSTTU CEHILLNOOS EFFLLOSSTU CEENNORRTU EEEFIMNRRT
+            CCEEILLRSU ADEIMNORSU AEEHINORST ABCEGILORT BEGILNOSTV AEFILLMRSU BCDEEEMRSU BCINOOPRSS EEMOPRRRTT ACEFHLNPRS ABEGIRSTTU ACCEINORRT
+            ADEILNNORT ACEMNORSTT EEINRSSSTU AACDDEEIMS ACEELLMNNS ACEEILMRRR CDEIINOSSV ACEEHLNORT CCEEMMNORS CEEHILRTUV DEEIMNRRSV AEGMNSSTTY
+            CEEILORSUU CDEGIINOST AEGOPPRRRT DEILOPRSST CEENORRSSV EEELQRRSTU BCELOOSSSU AEEHNPRSTT ABDEMORSTU EEGIMNRSTU DDEEINRSUV AEIJLNRRSU
+            BCELNORSTU EGIORRSUUV CEEHILLNSV DEFGIINRSU AEIIMNNRST BCEILORRSS AEELMNPRTV CDEHIOPRRS DEIJORSTTU DEEEJMNRSU ABEINOPSTT EINNOPRSSS
+            BCEEOSTTUV ADEEIINPRS ABCEILMNST BCEHORRSTU CCEILNOOSS AEIINPSSTT CELORSTTUV EEINOORSST ACEIQRRRTU EGIILLORSS ADEEGNPPRR CCEHORSTUX
+            EHIIMORSTU ACEEENRSTT ACHINORSTT EIMMNNOSTU AABEEILNSU AACENPRSTV CDEINORRUV EEEMNOPRRU EIMMORSTTU EEEILOSTTV ACDEELPPRR ADEGINRTTU
+            CEEGILNPSS ACEHNPRSTU EEINNRTTUV AEILMOSTTT BCEHORSSTU BEIINORSSV EEEIPRRSUV ADEEILPRST DEENORRSTU CEEGLLOOSU DEEELLNSTT ABEEHLSTTT
+            ACEEHRSSUU CEFORRRSUU CDEEINRTTU EEINOPPRRT ACEEHPRRSU AACCDHMNRT ACEGILMRRS AABBELOPRS EEEIMPRRTT AACEIRSTUV EHIILORSTU CEEILOORRT
+            DEEIIRRSTV EIIIORSTTU BEEMOQSTTU CEEHIIRRSS CDEGILLORS AEEIRSSTUU ACGILLNORS CELOPRSTTU ACEFFHRRSU ACEFINQSTU CDEEHIINRR CEEFILLORS
+            ACIINNSSTT AADDEIMNNR ABCELRSSSU AEGIILLOSU BDEEIOPRRS EGIORSSTTU AABDEGIMNS EEFIMRSSTY ACFIINOSTT AEEGILNRSS EEILPPRSUV CDEEIMPRRS
+            ACDEHIMNPS AEGIMNOQRU DEEHIINSTT AEIINOPSTT EEEGILPRSS AAEEGILSTX EEGIMNORSU CEEMNOQSTU EEEINOORTT DEEEILLSUV ACEGORSSTU AAEGHPRSSS
+            BCEEHNORSU ADDEIINOST EEILNORSUV AEEFIMNPST AEELSSSTUV AAEFGILNOS ABEMORSTTU EELNNOPRRS EEELMOPSTT ACEIINPRSV EEINPRSTTU AACDEGINRS
+            CILOORSSUV CEEFILRRSU AEEGMPRSSS CELNNOORSU ABCEEILORS AEFFIINPST EEEPQRRSUU EEILLMPRSU CEEHOPRSTU ABEGILNRST ABEEGRSSUV AEIMMORSTT
+            CEEIIOPRRS AAEILOPPRU BEIOQRSTUU AACENPPRST ACEGHIIMNS EEIOPRSSTU ACCEHILNSU EEGILPRRSU ACEEFIRSSU EELMOPSSSU EHIILNSTTU ACDEGINORS
+            DEEEHMORST AEGIORSUVY EEMNPPRSST AABCEEILRV ADEEILPRRS EILLRRSSTU CEEHILLSUV EEFRRRSSUU AABEELRSTU AACHIMNORT EEILNOQTUX CENNOOPRRU
+            AEEORRSSST BCEEILLORR AAEEIILRST CEELLMNOSU AACEILORTV ADEGNNORSV ADEEGMNRSV ABEFLRSSTU AABINRSSTT AEINOPRSUV DEGILLOSTU ACEEHNRRSV
+            ACEIMNORSS ADILMNNOST AEGLMNOPSU CDEEIMOPRR CCEILNOSST ACDEGORRSS CEEEILOPRS EIIILLORSV AAEEGLSTTV AEEQRSTTUU CEENNOPRSS ACEEIILRRR
+            CEEEIRRTUX EELLMOPSSU
+
+            CEIILNOPRS AEEGIMRSTT EIINOPRSTV ABEEIMRRSS EEFILLSTTU AAACDEHMRS CELPRSTUUU CEIMORRTUU AEFIORRSTV CEEEILLNTT CEEEINPRSS ACEHILPRST
+            CDEINNORTU CDEEEINRSV EEOPPRRSTU CEEEGILLNT EEEIOPRSSU AEELOPSTTU AILLNOPPSV DEIIIMNSTT AINNOORSTT AEFIIMRRST CDEIINORTU BEEILLOQSU
+            AEFGMNRSTU EEMNNORRST ACENORSTTT DEEEILNSST AEFIIPRSST AACEEGILRR AADEIMNRRS ABEIILSTTU CEEHORSTUV CEEFIILRTT CEEIINORST ACEEGRRSTU
+            ACCEEIILRR EGJLNOPRSU CENNOOPRRS ACEEHLLPRS CEEENPRSSU CELPRRSTUU AIILLNOSSU EEEINRSTTU CEEINRSTTU ADEIPSTTTU EGIILORSST EEGIIMNRSU
+            EEORRRTUUV CEFINNORTU CEEFNORRSV ACHIMNOPRS CEEILNOSTT CEEHOQSTTU ADIINOSTTU ACDEENNSTT BEELOPSTTU AEEMOQRRSU CEEEILLNRT AEHIORSTTU
+            AEIPQRRSTU ADEINOQSUZ AEEGIRSTTV EGIMPPRRSU CEEEIRSTTV AEEHLNPRST ACDEEGINNR CEEIINRRSS ABDEEGINRU ACEEHLPSTV AEIIMPRSST AEFIIMPRRS
+            ACEIISTTVV EIIORSSTUV ADEIIMRRST ACDELNNOOT EEIOPRRSTT EEEILNSSTU ACDEEILPST AEGIINORSV EEEILNRSST CEIINOPRSV CEEHORSTTU EGLNOOPRSU
+            CEHIMORSTU ABEEGIRSTT ADEEGILNNR EGIINRRSTU EGIORRUUVX CEEFFIORSU BEGIILNRSU EFIMNORSSU ABEINQRSSU EEIIMNNSTT AAABCDEMRS ABCEINORST
+            CCEEHORRST CEILOSSSTU CEEENPRRST EEELLMNNTT CEFFIIORSU AEGIMNRSTU CEILNNORTU AABEINNRSU CDEEENRSST EEIOPRRRST AEHIORRSTU ABEEELMNSS
+            CDEEENNSST ADEEENRSST CEINORRRSU BCEILORSUU EEELLNQRSU EEGIOPRTTU CDEEIRRTTU AEINORSTUV AEENORTUUV ABEFFIINST CEEEILLNTX ADEGIMNORS
