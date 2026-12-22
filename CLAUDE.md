@@ -112,7 +112,12 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.157 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.158 (2026-12-22). Nothing verified on a phone.
+- 0.1.158, awaiting the owner's verdict: 18 new games, 94 in the catalogue (numbers 77 to 94, one entry file per game `App/Modes/<Prefix>Entry.cs`,
+  scaffolded by `Tools/cent/gabarit/gabarit.py`, brief in `docs/brief-jeux.md`). The 2026-11-27 stop on new games is lifted for the ideas he voted
+  « oui » on 2026-12-22. Next: 0.1.159 (wave 5, 13 games, branch `vague-5`), wave 6 (8 letter and map games, branch `vague-6`), Les Mots Fléchés
+  last. Playing against « l'ordinateur » is allowed for Les Quatre Alignés, Les Enclos and Les Graines only. A finished build is published at once;
+  the usual tests and the on-screen pass come before the build.
 - 0.1.157 (owner's decision, 2026-12-22): the meta is REDUCED to places, companion, season (with Passe Or), friends and daily board. League,
   tournament, race, album, wheel, quests, daily gift, star chest, tour, star week, achievements, decors, shop and Gems are hidden, not deleted:
   `Core/Meta/MetaFocus.cs` (`Wanted` false gives everything back; remove a system from `Hidden` to reopen it alone). The older lines below
@@ -124,8 +129,9 @@ client-trusted (known limitation).
   `Wardrobe.cs`, `App/Companion/`, `App/Meta/CompanionScreen.cs`, `WardrobeScreen.cs`): paid care (about 140 coins a day), no punishment when
   neglected, clothes at fixed coin prices only (never a draw), monthly costume in the season. Meshes come from `Documents\Orderix_Persos` through
   `Tools/compagnon/convertir.py`. Spec: `docs/economie-design.md` section 8 in the Unity repo. Prices and neglect rule are ours, to contest.
-- Next games are validated on mock-ups first (2026-12-22): page https://claude.ai/artifact/GCZFGiX8ca5r9JyLbDJVS4 (50 ideas, source
-  `Tools/cent/idees50` in the Unity repo); the owner's votes are in the page's database, collection `avis`. No game is coded before his go.
+- Page « Tous les jeux d'Orderix » (https://claude.ai/artifact/GCZFGiX8ca5r9JyLbDJVS4, source `Tools/cent/idees50` in the Unity repo): every game
+  with a real capture, the ideas as mock-ups; the owner's votes are in its database, collection `avis`. Ten redone mock-ups await his new vote
+  (ids `<id>-2`): do not code them before.
 - 0.1.143 (note 201): version announcements go only to the devices of `appareils-autorises.txt` (on their `notes-<device>`
   topic, `pousser.annoncer_version`); phones leave the shared `orderix-versions-dev` topic. Testers keep game reminders and
   their own notes' notifications. Not seen on a phone.
@@ -177,7 +183,7 @@ client-trusted (known limitation).
   (73), Le Puzzle (74, tabbed pieces, reuses the Image Mystère photos), Les Mots Mêlés (75), La Roue des Lettres (76). French lexicon:
   Grammalecte 7.7 under MPL 2.0 (`Core/FrenchLexicon.cs`, `Tools/lexique/fabriquer.py` then `pluriels.py`); the derived word lists must stay
   public: they are on this repo's `gh-pages` branch in `lexique/` (update them when the lists change). Le Mot Mystère now reads it.
-- OWNER'S ORDER (2026-11-27): no new game until he asks again. He found production far too slow; post mortem:
+- OWNER'S ORDER (2026-11-27, lifted 2026-12-22 for the ideas he voted « oui »): no new game until he asks again. He found production far too slow; post mortem:
   https://claude.ai/artifact/8v3ZALRSfuaz3ALR1yyVAd , measures in `docs/postmortem/2026-11-27-mesures.md`. Method changed: a game's
   geometry is checked by off-editor tests (a pure `…Layout` class), and the whole wave gets ONE short on-screen pass in one editor
   opening (one capture per game), never a series of captures per game; never run `tests.sh` without `--courants` from Play Mode (it hung
