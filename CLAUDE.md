@@ -112,10 +112,12 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.160 (2026-12-22). Nothing verified on a phone.
-- In progress for 0.1.161 (owner's ask, 2026-12-22): La Troupe (n° 71) becomes the replica of the game shown in a mobile ad (branch `troupe`): fixed
-  bridge, the troop slides at the bottom and shoots by itself, barrels giving soldiers on the right (+1 … +99), weapons on the left, enemy waves and
-  giants in the middle. Our own graphics; no name or image of the ad in the repo. It replaces the gates of the 0.1.137-0.1.141 line below.
+- Dev version online: 0.1.161 (2026-12-22). Nothing verified on a phone.
+- 0.1.161, awaiting the owner's verdict: La Troupe (n° 71) is the replica of the game shown in a mobile ad he sent (`TroupeGame`, `TroupeBot`,
+  `TroupeLayout`, `TroupeArt`, `TroupeScene`, `TroupeStage`): fixed bridge, the troop slides at the bottom and shoots by itself, barrels giving soldiers
+  on the right (+1 … +99), weapons on the left, waves and giants in the middle; won when the last giant falls. Balance measured by bots only (an
+  attentive player wins 77 % of daily puzzles). No name or image of the ad in the repo. The gates of the 0.1.137-0.1.141 line below are gone.
+  Le Serpent starts long (16 rings at level 1), Les Différences has seven differences from level 1.
 - 0.1.160, awaiting the owner's verdict: 9 new games, 116 in the catalogue (numbers 108 to 116: La Gaufre, La Grille aux Mots, Le Mot le Plus Long, Les
   Lettres Codées, Les Mots Coupés, Le Lien, Le Rébus, La Carte Muette, Les Mots Fléchés). Every idea he voted « oui » is coded: no new game until he
   votes on the ten redone mock-ups. A home-made `Graphic` needs `[RequireComponent(typeof(CanvasRenderer))]` (`GraphicRendererTests`).
