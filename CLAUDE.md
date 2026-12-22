@@ -112,12 +112,13 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.162 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.163 (2026-12-22). Nothing verified on a phone.
+- 0.1.163 (owner's ask): everyone's progress in La Troupe is erased once, at the first opening (`ModeResets` in `App/PlayerState.cs`, applied in
+  `PlayerState.Load` and `AppRoot.AdoptState`, so an older online save cannot undo it). To reset another game: one more line with a new name.
 - 0.1.162 (one note), awaiting the owner's verdict: Les Chaînes has no loop rule any more; a chain of 8 dots or more (`ChainesGame.PowerAt`) is charged
   and, on release, destroys the whole row and column of its last dot, ice and weights included (`Harvest`, `Result.Power`). To contest: « 8 connexions »
   read as 8 dots; goals tuned on a constructed average player (30 per colour at level 1, 29 at the daily puzzle), never on real games; the burst was
-  never seen in motion. Known red test: `TroupeGameTests.ThePilot_WinsAtEveryLevel` times out (201 s for 180 s), split per level on the unmerged
-  branch `reset-troupe` of the Unity repo.
+  never seen in motion.
 - 0.1.161, awaiting the owner's verdict: La Troupe (n° 71) is the replica of the game shown in a mobile ad he sent (`TroupeGame`, `TroupeBot`,
   `TroupeLayout`, `TroupeArt`, `TroupeScene`, `TroupeStage`): fixed bridge, the troop slides at the bottom and shoots by itself, barrels giving soldiers
   on the right (+1 … +99), weapons on the left, waves and giants in the middle; won when the last giant falls. Balance measured by bots only (an
