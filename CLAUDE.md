@@ -112,7 +112,13 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.143 (2026-11-27). Nothing verified on a phone.
+- Dev version online: 0.1.155 (2026-12-22). Nothing verified on a phone.
+- 0.1.155 (owner's ask), awaiting his verdict: 3D companion, a coin sink (third pane of Collection, open at 12 wins; `Core/Meta/Companion.cs`,
+  `Wardrobe.cs`, `App/Companion/`, `App/Meta/CompanionScreen.cs`, `WardrobeScreen.cs`): paid care (about 140 coins a day), no punishment when
+  neglected, clothes at fixed coin prices only (never a draw), monthly costume in the season. Meshes come from `Documents\Orderix_Persos` through
+  `Tools/compagnon/convertir.py`. Spec: `docs/economie-design.md` section 8 in the Unity repo. Prices and neglect rule are ours, to contest.
+- Next games are validated on mock-ups first (2026-12-22): page https://claude.ai/artifact/GCZFGiX8ca5r9JyLbDJVS4 (50 ideas, source
+  `Tools/cent/idees50` in the Unity repo); the owner's votes are in the page's database, collection `avis`. No game is coded before his go.
 - 0.1.143 (note 201): version announcements go only to the devices of `appareils-autorises.txt` (on their `notes-<device>`
   topic, `pousser.annoncer_version`); phones leave the shared `orderix-versions-dev` topic. Testers keep game reminders and
   their own notes' notifications. Not seen on a phone.
