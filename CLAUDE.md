@@ -112,10 +112,12 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.158 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.159 (2026-12-22). Nothing verified on a phone.
+- 0.1.159, awaiting the owner's verdict: 13 new games, 107 in the catalogue (numbers 95 to 107: Bulles, Collier, Briques, Cascade de Fruits, Pétanque,
+  Tranches, Serpent, Vis, Fabrique, Paires, Fouillis, Différences, Graines). Fluidity on a phone never measured (Différences and Vis draw a lot).
 - 0.1.158, awaiting the owner's verdict: 18 new games, 94 in the catalogue (numbers 77 to 94, one entry file per game `App/Modes/<Prefix>Entry.cs`,
   scaffolded by `Tools/cent/gabarit/gabarit.py`, brief in `docs/brief-jeux.md`). The 2026-11-27 stop on new games is lifted for the ideas he voted
-  « oui » on 2026-12-22. Next: 0.1.159 (wave 5, 13 games, branch `vague-5`), wave 6 (8 letter and map games, branch `vague-6`), Les Mots Fléchés
+  « oui » on 2026-12-22. Next: 0.1.160 (wave 6, 8 letter and map games, branch `vague-6`), then Les Mots Fléchés (branch `vague-7`)
   last. Playing against « l'ordinateur » is allowed for Les Quatre Alignés, Les Enclos and Les Graines only. A finished build is published at once;
   the usual tests and the on-screen pass come before the build.
 - 0.1.157 (owner's decision, 2026-12-22): the meta is REDUCED to places, companion, season (with Passe Or), friends and daily board. League,
