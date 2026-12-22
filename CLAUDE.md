@@ -112,13 +112,18 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.159 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.160 (2026-12-22). Nothing verified on a phone.
+- In progress for 0.1.161 (owner's ask, 2026-12-22): La Troupe (n° 71) becomes the replica of the game shown in a mobile ad (branch `troupe`): fixed
+  bridge, the troop slides at the bottom and shoots by itself, barrels giving soldiers on the right (+1 … +99), weapons on the left, enemy waves and
+  giants in the middle. Our own graphics; no name or image of the ad in the repo. It replaces the gates of the 0.1.137-0.1.141 line below.
+- 0.1.160, awaiting the owner's verdict: 9 new games, 116 in the catalogue (numbers 108 to 116: La Gaufre, La Grille aux Mots, Le Mot le Plus Long, Les
+  Lettres Codées, Les Mots Coupés, Le Lien, Le Rébus, La Carte Muette, Les Mots Fléchés). Every idea he voted « oui » is coded: no new game until he
+  votes on the ten redone mock-ups. A home-made `Graphic` needs `[RequireComponent(typeof(CanvasRenderer))]` (`GraphicRendererTests`).
 - 0.1.159, awaiting the owner's verdict: 13 new games, 107 in the catalogue (numbers 95 to 107: Bulles, Collier, Briques, Cascade de Fruits, Pétanque,
   Tranches, Serpent, Vis, Fabrique, Paires, Fouillis, Différences, Graines). Fluidity on a phone never measured (Différences and Vis draw a lot).
 - 0.1.158, awaiting the owner's verdict: 18 new games, 94 in the catalogue (numbers 77 to 94, one entry file per game `App/Modes/<Prefix>Entry.cs`,
   scaffolded by `Tools/cent/gabarit/gabarit.py`, brief in `docs/brief-jeux.md`). The 2026-11-27 stop on new games is lifted for the ideas he voted
-  « oui » on 2026-12-22. Next: 0.1.160 (wave 6, 8 letter and map games, branch `vague-6`), then Les Mots Fléchés (branch `vague-7`)
-  last. Playing against « l'ordinateur » is allowed for Les Quatre Alignés, Les Enclos and Les Graines only. A finished build is published at once;
+  « oui » on 2026-12-22. Playing against « l'ordinateur » is allowed for Les Quatre Alignés, Les Enclos and Les Graines only. A finished build is published at once;
   the usual tests and the on-screen pass come before the build.
 - 0.1.157 (owner's decision, 2026-12-22): the meta is REDUCED to places, companion, season (with Passe Or), friends and daily board. League,
   tournament, race, album, wheel, quests, daily gift, star chest, tour, star week, achievements, decors, shop and Gems are hidden, not deleted:
