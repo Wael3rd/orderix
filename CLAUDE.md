@@ -112,7 +112,15 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.164 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.165 (2026-12-22). Nothing verified on a phone.
+- 0.1.165 (eight notes), awaiting the owner's verdict: « Passer ce jeu » under « C'EST PARTI » on the intro card of a game the app chose (`GameScreen.proposed`,
+  set by every launch of `HomeMain.NextGame`'s pick; `HomeMain.Pass` hides the game from proposals until the next day, `Core/PassedGames`); note 251 was read
+  as « a gameplay I do not like », to contest. Les Bulles and Le Collier aim from the ball itself (`BullesAim.FromBall`, cancel only under the ball; Les Briques
+  keep `FromFinger`). Les Chaînes: the board contour is the charge gauge, rainbow at 8, juicier bursts (`ChainesFx`), never seen in motion. Le Serpent: each
+  fruit adds at least 0.15 cell/s (daily 4.6 → 8, Légende up to 10.9), never played by a human. Les Reines: no automatic hint any more (`HintSeconds` 0; other
+  games keep theirs). La Gaufre: a yellow letter on a crossing carries a double arrow saying which word (`MarkAcross`, `MarkDown`); lesson says « Dans le mot ».
+  La Carte Muette: the world's share grows with rank, Légende = 10 world places (only 23 rank-3 world places exist: add about ten). `tests.sh` without option
+  ran every long test (over 20 minutes, cut): use `--courants` then `--filtre <Game>` for the games that changed.
 - 0.1.164, awaiting the owner's verdict: 9 new games, 123 in the catalogue (numbers 85, 107, 117 to 123: Les Ampoules, Pile Poil, Le Compte est Bon, Les
   Goupilles, Qui Habite Où ?, Les Nœuds, La Pièce Manquante, Les Portes, Le Portrait); Les Graines and La Grille Éclair are removed at his request. Le Trou
   was voted « non »; no mock-up is waiting for a vote. Goupilles and Portes play from precomputed banks (`Tools/goupilles`, `Tools/portescouleur`): rebuild
