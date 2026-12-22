@@ -112,10 +112,17 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.165 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.167 (2026-12-22). Nothing verified on a phone.
+- 0.1.166 and 0.1.167 (five notes), awaiting the owner's verdict: 121 games in the catalogue, La Pièce Manquante and La Clôture are removed at his request
+  (their share pages stay on `gh-pages`). Les Bulles and Le Collier: a thumb UNDER the ball aims too, like its mirror image above the shooter
+  (`BullesAim.FromBall(dx, dy, floor, …)`); cancel = leave the frame by the bottom (`BullesLayout.Result.FloorUnder`). The three shooter games fire where the
+  finger stood 0.08 s before lifting (`AimHold` in `Core/BullesAim.cs`, wired in `BullesPad`): the cause of note 254 is assumed, not proven. Pile Poil climbs
+  at each rank (10, 15 at the daily puzzle, 25, 40, 60, 90, 130, 180, 250 floors at Légende, faster and tighter there); tuned on bots only (Légende: 80 % for a
+  20 ms player, 1 % for a 25 ms one), to contest. `tests.sh` without option runs every long test as soon as a Bulles file changes (cut at 20 minutes): use
+  `--courants` then `--filtre Bulles`. The off-editor launcher reports 19 « new » failures that exist on main (meta classes): refresh `echecs_connus.txt`.
 - 0.1.165 (eight notes), awaiting the owner's verdict: « Passer ce jeu » under « C'EST PARTI » on the intro card of a game the app chose (`GameScreen.proposed`,
   set by every launch of `HomeMain.NextGame`'s pick; `HomeMain.Pass` hides the game from proposals until the next day, `Core/PassedGames`); note 251 was read
-  as « a gameplay I do not like », to contest. Les Bulles and Le Collier aim from the ball itself (`BullesAim.FromBall`, cancel only under the ball; Les Briques
+  as « a gameplay I do not like », to contest. Les Bulles and Le Collier aim from the ball itself (`BullesAim.FromBall`; cancel moved in 0.1.166, see above; Les Briques
   keep `FromFinger`). Les Chaînes: the board contour is the charge gauge, rainbow at 8, juicier bursts (`ChainesFx`), never seen in motion. Le Serpent: each
   fruit adds at least 0.15 cell/s (daily 4.6 → 8, Légende up to 10.9), never played by a human. Les Reines: no automatic hint any more (`HintSeconds` 0; other
   games keep theirs). La Gaufre: a yellow letter on a crossing carries a double arrow saying which word (`MarkAcross`, `MarkDown`); lesson says « Dans le mot ».
