@@ -112,7 +112,14 @@ client-trusted (known limitation).
 
 - 2026-11-22: active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo);
   this repo keeps the shared journal `docs/journal.md`.
-- Dev version online: 0.1.163 (2026-12-22). Nothing verified on a phone.
+- Dev version online: 0.1.164 (2026-12-22). Nothing verified on a phone.
+- 0.1.164, awaiting the owner's verdict: 9 new games, 123 in the catalogue (numbers 85, 107, 117 to 123: Les Ampoules, Pile Poil, Le Compte est Bon, Les
+  Goupilles, Qui Habite Où ?, Les Nœuds, La Pièce Manquante, Les Portes, Le Portrait); Les Graines and La Grille Éclair are removed at his request. Le Trou
+  was voted « non »; no mock-up is waiting for a vote. Goupilles and Portes play from precomputed banks (`Tools/goupilles`, `Tools/portescouleur`): rebuild
+  them when their simulation or solver changes. La Grille aux Mots shows every word from the start (his note 240, replaces his earlier vote).
+- Friend's time notification (note 226, 0.1.164): trigger `results_avis_amies` fills `avis_amies` (migration 0007, applied on `orderix-staging` ONLY), the PC
+  watcher (`veille.py`, class `Amies`) sends it to the topic `amie-<user id>`, `FriendPush.java` shows it; switch « Temps des amies » in Réglages
+  (`App/Compete/FriendAlerts.cs`). Nothing is sent when the PC is off: move the sending to the server before a real release. Never received on a phone.
 - 0.1.163 (owner's ask): everyone's progress in La Troupe is erased once, at the first opening (`ModeResets` in `App/PlayerState.cs`, applied in
   `PlayerState.Load` and `AppRoot.AdoptState`, so an older online save cannot undo it). To reset another game: one more line with a new name.
 - 0.1.162 (one note), awaiting the owner's verdict: Les Chaînes has no loop rule any more; a chain of 8 dots or more (`ChainesGame.PowerAt`) is charged
