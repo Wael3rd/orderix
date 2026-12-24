@@ -111,7 +111,7 @@ client-trusted (known limitation).
 ## State
 
 - Active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo, read its CLAUDE.md); this repo keeps the journal, SQL migrations and `gh-pages`.
-- Online dev version: 0.1.169 (2026-12-24), 121 games. Nothing verified on a phone. 0.1.158 to 0.1.169 await the owner's verdict; no new game until he asks.
+- Online dev version: 0.1.170 (2026-12-24), 121 games. Nothing verified on a phone. 0.1.158 to 0.1.170 await the owner's verdict; no new game until he asks.
 - The meta is reduced on purpose (hidden, not deleted): `Core/Meta/MetaFocus.cs`. Wheel and chests are never sold for coins, Gems or money.
 - A finished build is published at once; the usual tests and the on-screen pass come before it (`tests.sh --courants`, then `--filtre <Game>`, never without option).
 - Several sessions share these repos: `Tools/retours/guichet.py` (Unity repo), queue « notes » for the journal, `retours.json` and this file, « publication » for `main`, the editor and `publier.sh`.
