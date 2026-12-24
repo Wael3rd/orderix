@@ -111,9 +111,9 @@ client-trusted (known limitation).
 ## State
 
 - Active work is the native Unity rebuild in `C:\Github\MobileGames\OrderixUnity` (private repo, read its CLAUDE.md); this repo keeps the journal, SQL migrations and `gh-pages`.
-- Online dev version: 0.1.177 (2026-12-24), 172 games. Nothing verified on a phone. 0.1.158 to 0.1.177 await the owner's verdict. New games are made in the editor-free workshop (`Tools/atelier/`, wiki `topics/adding-games.md`), only when the owner asks.
+- Online dev version: 0.1.177 (2026-12-24), 172 games. Nothing verified on a phone. 0.1.158 to 0.1.177 await the owner's verdict. Asked, not answered: filter the second finger in five older games (wiki `topics/open-decisions.md`). New games are made in the editor-free workshop (`Tools/atelier/`, wiki `topics/adding-games.md`), only when the owner asks.
 - The meta is reduced on purpose (hidden, not deleted): `Core/Meta/MetaFocus.cs`. Wheel and chests are never sold for coins, Gems or money.
-- A finished build is published at once; the usual tests and the on-screen pass come before it (`tests.sh --courants`, then `--filtre <Game>`, never without option).
+- A finished build is published at once; the usual tests and the on-screen pass come before it (`tests.sh` without option: it picks the tests from what changed, about 3 min when only games changed).
 - Several sessions share these repos: `Tools/retours/guichet.py` (Unity repo), queue « notes » for the journal, `retours.json` and this file, « publication » for `main`, the editor and `publier.sh`.
 - `orderix-staging` has migrations up to 0007; `orderix-prod` has not received 0006 and 0007. Friend notifications leave from this PC only.
 - Before changing a game or a system, search its name in the wiki's `topics/version-log.md` (reasons, tuning, points to contest). Release details go there, not here: keep this section under 8 lines.
