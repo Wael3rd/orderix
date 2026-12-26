@@ -1272,3 +1272,4 @@ Wael a rappuyé sur « Corriger maintenant » sur la note `071404-15` (lien d'in
   - La Corde Coupée garde son nom (il avait été prévenu qu'il est proche d'un jeu connu).
   - Le compte reste à 365 : tout jeu retiré à partir de maintenant sera remplacé. Idée d'abord votée sur maquette, comme les autres ; aucune idée votée « oui » n'est en réserve aujourd'hui.
   - Le bandeau de partie (`GameScreen.Banner`) s'élargit avec son texte : « Même table, on recommence » en débordait dans Le Billard et Le Mini-Golf. Version 0.1.185, publiée si la suite de l'éditeur est verte.
+- **26/12, 20 h 04 — Version 0.1.185 en ligne** : bandeau de partie à la taille de son texte (Le Billard, Le Mini-Golf). 365 jeux.
