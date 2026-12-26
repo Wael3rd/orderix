@@ -1227,3 +1227,8 @@ Wael a rappuyé sur « Corriger maintenant » sur la note `071404-15` (lien d'in
 - **26/12, 14 h 41 — « 365 » : « Tout est noté ». Les 270 idées sont votées : 195 oui, 74 non, 1 à revoir (La Traversée, déjà codée sur sa description). 173 en ligne + 196 = 369 jeux : l'objectif est atteint en nombre, il ne faut plus d'idées.** Les 64 nouveaux « oui » sont en chantier (jours 308 à 371).
   - Son commentaire sur La Nuance : « Ajoute un timer par couleur. Si tu es pas assez rapide +x secondes. »
   - À cette heure, 116 des 132 premiers jeux passent la vérification complète ; chacun est relu par un œil neuf avant d'entrer dans le jeu.
+- **26/12, 15 h 48 — Version 0.1.180 en ligne : 46 jeux du chantier « 365 », 219 en tout** (mise à jour de 14 Mo depuis la 0.1.179).
+  - Codés chacun par un agent, puis relus par un œil neuf : presque chaque jeu avait un défaut de geste ou d'indice (doigt perdu quand on quitte l'application, indice dépensé pour rien, étoile perdue sans l'annoncer). Corrigés avant l'entrée.
+  - Ils suivent les autres sur le Parcours (`JourneyMap.Order`), sans déplacer un niveau ; leurs liens de défi sont en ligne.
+  - Le lot 2 (66 jeux, 285) est vérifié hors éditeur et entre dans la version suivante. Rien n'a été essayé avec un vrai doigt : l'avis de Wael est attendu.
+  - Piège : l'éditeur arrondit les nombres autrement que le téléphone et que les tests hors éditeur ; un test de difficulté sur six tirages y échouait (Les Pochoirs), il en prend seize.
