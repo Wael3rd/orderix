@@ -1224,3 +1224,6 @@ Wael a rappuyé sur « Corriger maintenant » sur la note `071404-15` (lien d'in
   - Ses commentaires : Le Carrelage « c'est joli mais j'y comprends rien » (règle à simplifier, la clarté d'abord) ; Le Sandwich « pas de porc dans les recettes » (appliqué à tous les jeux de cuisine) ; La Traversée « tu peux plutôt juste faire un frogger mais avec peut-être un nombre de coups limités ? ».
   - Mon choix : La Traversée est codée directement sur sa description, sans nouvelle maquette à voter.
   - Consigne et suivi : `C:/Github/MobileGames/Orderix-chantiers/VAGUE11.md` et `SUIVI-365.md`.
+- **26/12, 14 h 41 — « 365 » : « Tout est noté ». Les 270 idées sont votées : 195 oui, 74 non, 1 à revoir (La Traversée, déjà codée sur sa description). 173 en ligne + 196 = 369 jeux : l'objectif est atteint en nombre, il ne faut plus d'idées.** Les 64 nouveaux « oui » sont en chantier (jours 308 à 371).
+  - Son commentaire sur La Nuance : « Ajoute un timer par couleur. Si tu es pas assez rapide +x secondes. »
+  - À cette heure, 116 des 132 premiers jeux passent la vérification complète ; chacun est relu par un œil neuf avant d'entrer dans le jeu.
