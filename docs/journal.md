@@ -1268,3 +1268,7 @@ Wael a rappuyé sur « Corriger maintenant » sur la note `071404-15` (lien d'in
   - 365 tout juste : tout nouveau retrait fait passer sous le cap ; à Wael de dire s'il faut alors un remplaçant.
   - À trancher par Wael : le nom « La Corde Coupée », proche d'un jeu connu ; le bandeau « Même table, on recommence » qui déborde dans Le Billard et Le Mini-Golf. La Catapulte s'écarte de la maquette : bras à cuillère, bouteilles de limonade (elles ressemblaient à du vin).
   - Incident : la mémoire du PC était presque pleine (Street Fighter 6 ouvert) et la publication a été coupée après la fabrication ; reprise par `publier.sh "<notes>" --envoi-seul`, sans refaire l'application.
+- **26/12, 19 h 41 — Trois décisions de Wael (« Oui oui oui »).**
+  - La Corde Coupée garde son nom (il avait été prévenu qu'il est proche d'un jeu connu).
+  - Le compte reste à 365 : tout jeu retiré à partir de maintenant sera remplacé. Idée d'abord votée sur maquette, comme les autres ; aucune idée votée « oui » n'est en réserve aujourd'hui.
+  - Le bandeau de partie (`GameScreen.Banner`) s'élargit avec son texte : « Même table, on recommence » en débordait dans Le Billard et Le Mini-Golf. Version 0.1.185, publiée si la suite de l'éditeur est verte.
